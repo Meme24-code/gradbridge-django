@@ -1,0 +1,536 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1c3a">
+    <meta name="description"
+        content="A more human way for graduates to showcase their skills and for teams to discover emerging talent.">
+    <title>GradBridge | Talent meets what's next</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'core/style.css' %}">
+
+
+</head>
+
+<body>
+    <div class="landing-page" id="home">
+        <header class="landing-header">
+            <a class="brand landing-brand" href="#home" aria-label="GradBridge home">
+                <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <span>Grad<span class="brand-accent">Bridge</span></span>
+            </a>
+            <nav class="landing-nav" aria-label="Main navigation">
+                <a href="#how-it-works">How it works</a>
+                <a href="#for-everyone">Who it's for</a>
+            </nav>
+            <button class="landing-login" type="button" data-open-dashboard>Explore workspace <i
+                    data-lucide="arrow-up-right" aria-hidden="true"></i></button>
+        </header>
+
+        <main>
+            <section class="landing-hero">
+                <div class="hero-copy">
+                    <div class="hero-eyebrow"><span class="live-dot"></span> A better start for brilliant careers</div>
+                    <h1>Where new talent meets <span>what's next.</span></h1>
+                    <p class="hero-description">A more human way for graduates to show what they can do — and for teams
+                        to find the people who will help them grow.</p>
+                    <div class="hero-actions">
+                        <button class="hero-button hero-button-primary" type="button" data-open-dashboard>Discover the
+                            platform <i data-lucide="arrow-right" aria-hidden="true"></i></button>
+                        <a class="hero-button hero-button-secondary" href="#how-it-works"><span class="play-icon"><i
+                                    data-lucide="play" aria-hidden="true"></i></span> See how it works</a>
+                    </div>
+                    <div class="hero-proof">
+                        <div class="proof-avatars" aria-hidden="true">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=72&q=80"
+                                alt="">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=72&q=80"
+                                alt="">
+                            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=72&q=80"
+                                alt="">
+                        </div>
+                        <p><strong>A network built on potential</strong><span>Made for the people shaping
+                                tomorrow</span></p>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <img class="hero-image"
+                        src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85"
+                        alt="A team sharing ideas around a table">
+                    <div class="hero-image-shade"></div>
+                    <div class="hero-image-caption"><span class="caption-icon"><i data-lucide="sparkles"
+                                aria-hidden="true"></i></span><span><strong>Good work starts with a
+                                connection.</strong><small>Make the next one count.</small></span></div>
+                    <div class="hero-note"><span class="note-icon"><i data-lucide="move-up-right"
+                                aria-hidden="true"></i></span><span><strong>Skills over guesswork</strong><small>See the
+                                work behind the CV</small></span></div>
+                </div>
+            </section>
+
+            <section class="landing-stats" aria-label="GradBridge at a glance">
+                <p>Making the first step feel like a real opportunity.</p>
+                <div><strong>1,200+</strong><span>emerging graduates</span></div>
+                <div><strong>Across disciplines</strong><span>from design to data</span></div>
+                <div><strong>Built for people</strong><span>not just applications</span></div>
+            </section>
+
+            <section class="landing-how" id="how-it-works">
+                <div class="landing-section-heading">
+                    <span class="section-kicker">A more useful way forward</span>
+                    <h2>Make room for <span>what people can become.</span></h2>
+                    <p>Bring skills, real projects and thoughtful conversations into one place.</p>
+                </div>
+                <div class="landing-feature-grid">
+                    <article class="landing-feature">
+                        <span class="feature-icon feature-green"><i data-lucide="scan-search"
+                                aria-hidden="true"></i></span>
+                        <span class="feature-number">01 / DISCOVER</span>
+                        <h3>Find potential, not just keywords.</h3>
+                        <p>Explore emerging talent by the skills, interests and projects that make each person
+                            different.</p>
+                        <button class="feature-link" type="button" data-open-dashboard>Explore talent <i
+                                data-lucide="arrow-right" aria-hidden="true"></i></button>
+                    </article>
+                    <article class="landing-feature">
+                        <span class="feature-icon feature-coral"><i data-lucide="layers-2"
+                                aria-hidden="true"></i></span>
+                        <span class="feature-number">02 / SHOWCASE</span>
+                        <h3>Let the work speak for itself.</h3>
+                        <p>Give graduates a place to share the thinking, craft and curiosity behind their best work.</p>
+                        <a class="feature-link" href="#for-everyone">See who it's for <i data-lucide="arrow-right"
+                                aria-hidden="true"></i></a>
+                    </article>
+                    <article class="landing-feature">
+                        <span class="feature-icon feature-yellow"><i data-lucide="messages-square"
+                                aria-hidden="true"></i></span>
+                        <span class="feature-number">03 / CONNECT</span>
+                        <h3>Start with a real conversation.</h3>
+                        <p>Build meaningful connections between the people with fresh ideas and teams ready to grow.</p>
+                        <button class="feature-link" type="button" data-open-dashboard>Meet your next connection <i
+                                data-lucide="arrow-right" aria-hidden="true"></i></button>
+                    </article>
+                </div>
+            </section>
+
+            <section class="landing-audience" id="for-everyone">
+                <div class="audience-copy">
+                    <span class="section-kicker">Better, together</span>
+                    <h2>A bridge between <span>ambition and opportunity.</span></h2>
+                    <p>Whether you're taking your first career step or building a team for what's next, GradBridge helps
+                        you find the right people and start on equal footing.</p>
+                    <button class="hero-button hero-button-primary" type="button" data-open-dashboard>Take a closer look
+                        <i data-lucide="arrow-right" aria-hidden="true"></i></button>
+                </div>
+                <div class="audience-cards">
+                    <article class="audience-card">
+                        <span class="audience-card-icon"><i data-lucide="graduation-cap" aria-hidden="true"></i></span>
+                        <div><span>FOR GRADUATES</span>
+                            <h3>Your next step starts with your story.</h3>
+                            <p>Showcase your skills, share your projects and meet people who see your potential.</p>
+                        </div>
+                        <i class="audience-arrow" data-lucide="arrow-up-right" aria-hidden="true"></i>
+                    </article>
+                    <article class="audience-card">
+                        <span class="audience-card-icon audience-coral"><i data-lucide="building-2"
+                                aria-hidden="true"></i></span>
+                        <div><span>FOR TEAMS</span>
+                            <h3>Meet the talent your future needs.</h3>
+                            <p>Discover graduates through the work they care about and the skills they bring.</p>
+                        </div>
+                        <i class="audience-arrow" data-lucide="arrow-up-right" aria-hidden="true"></i>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="landing-footer">
+            <a class="brand landing-brand" href="#home" aria-label="GradBridge home">
+                <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <span>Grad<span class="brand-accent">Bridge</span></span>
+            </a>
+            <span>Good work begins with a connection.</span>
+            <button type="button" data-open-dashboard>Explore GradBridge <i data-lucide="arrow-right"
+                    aria-hidden="true"></i></button>
+            <small>© 2025 GradBridge</small>
+        </footer>
+    </div>
+
+    <div class="app-shell" id="app-shell" hidden>
+        <aside class="sidebar" aria-label="Main navigation">
+            <a class="brand" href="#discover" aria-label="GradBridge home">
+                <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <span>grad<span class="brand-accent">bridge</span></span>
+            </a>
+
+            <div class="workspace-switcher">
+                <div class="workspace-avatar">N</div>
+                <div class="workspace-copy"><strong>Northstar Studio</strong><span>Recruiter workspace</span></div>
+                <i data-lucide="chevrons-up-down" aria-hidden="true"></i>
+            </div>
+
+            <span class="nav-label">WORKSPACE</span>
+            <nav class="primary-nav" aria-label="Workspace">
+                <button class="nav-item active" data-view="discover"><i data-lucide="scan-search"></i><span>Discover
+                        talent</span></button>
+                <button class="nav-item" data-view="network"><i data-lucide="users-round"></i><span>My
+                        network</span><span class="nav-count" aria-label="8 connections">8</span></button>
+                <button class="nav-item" data-view="opportunities"><i
+                        data-lucide="briefcase-business"></i><span>Opportunities</span></button>
+                <button class="nav-item" data-view="events"><i data-lucide="calendar-days"></i><span>Events</span><span
+                        class="nav-dot"></span></button>
+                <button class="nav-item" data-view="messages"><i
+                        data-lucide="messages-square"></i><span>Messages</span><span
+                        class="message-count">3</span></button>
+            </nav>
+
+            <span class="nav-label tools-label">MANAGE</span>
+            <nav class="primary-nav" aria-label="Account management">
+                <button class="nav-item" data-view="company"><i data-lucide="building-2"></i><span>Company
+                        profile</span></button>
+                <button class="nav-item" data-view="settings"><i
+                        data-lucide="settings-2"></i><span>Settings</span></button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="plan-card">
+                    <div class="plan-icon"><i data-lucide="sparkles"></i></div>
+                    <strong>Make better matches</strong>
+                    <p>Complete your company profile to reach the right graduates.</p>
+                    <a href="#company-profile" data-view-link="company">Complete profile <i
+                            data-lucide="arrow-up-right"></i></a>
+                    <div class="plan-progress"><span></span></div>
+                    <small>Profile strength <b>68%</b></small>
+                </div>
+                <button class="account-button" aria-label="Open account menu">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=96&q=80"
+                        alt="">
+                    <span><strong>Alex Morgan</strong><small>Talent partner</small></span>
+                    <i data-lucide="more-horizontal"></i>
+                </button>
+            </div>
+        </aside>
+
+        <main class="main-area">
+            <header class="topbar">
+                <div class="breadcrumb"><span>Workspace</span><i data-lucide="chevron-right"></i><strong
+                        id="breadcrumb-current">Discover talent</strong></div>
+                <div class="topbar-actions">
+                    <a class="icon-button" href="#home" data-show-home aria-label="Back to website"><i
+                            data-lucide="house"></i></a>
+                    <div class="topbar-divider"></div>
+                    <span class="topbar-date">Thursday, 24 October</span>
+                </div>
+            </header>
+
+            <div class="page-content">
+                <section class="page" id="page-discover" aria-labelledby="discover-title">
+                    <section class="welcome-row">
+                        <div>
+                            <div class="eyebrow"><span class="live-dot"></span> YOUR TALENT NETWORK</div>
+                            <h1 id="discover-title">Find your next <span>standout.</span></h1>
+                            <p>Meet graduates with the skills, ideas and drive your team needs.</p>
+                        </div>
+                        <button class="button button-dark" id="post-opportunity"><i data-lucide="plus"></i> Post an
+                            opportunity</button>
+                    </section>
+
+                    <section class="summary-strip" aria-label="Talent network summary">
+                        <div class="summary-item"><span class="summary-icon icon-green"><i
+                                    data-lucide="user-round-search"></i></span>
+                            <div><strong>1,284</strong><small>graduates in your reach</small></div><span
+                                class="summary-trend">+12% <i data-lucide="trending-up"></i></span>
+                        </div>
+                        <div class="summary-item"><span class="summary-icon icon-coral"><i
+                                    data-lucide="user-round-plus"></i></span>
+                            <div><strong id="connection-stat">24</strong><small>new connections this month</small></div>
+                            <span class="summary-trend">+6 <i data-lucide="trending-up"></i></span>
+                        </div>
+                        <div class="summary-item"><span class="summary-icon icon-yellow"><i
+                                    data-lucide="folder-kanban"></i></span>
+                            <div><strong>86</strong><small>portfolios viewed</small></div><span
+                                class="summary-trend">+18%
+                                <i data-lucide="trending-up"></i></span>
+                        </div>
+                        <div class="summary-item summary-insight"><span class="insight-mark"><i
+                                    data-lucide="sparkles"></i></span>
+                            <div><small>GOOD TO KNOW</small><strong>12 new design graduates match your search</strong>
+                            </div>
+                            <button class="text-arrow" data-focus-search aria-label="Explore matching graduates"><i
+                                    data-lucide="arrow-right"></i></button>
+                        </div>
+                    </section>
+
+                    <div class="content-grid" id="discover-view">
+                        <section class="discover-column">
+                            <div class="section-heading">
+                                <div>
+                                    <h2>Explore graduates</h2>
+                                    <p>Real people. Real projects. Potential you can see.</p>
+                                </div>
+                                <button class="filter-toggle" id="filter-toggle"><i
+                                        data-lucide="sliders-horizontal"></i>
+                                    Filters <span class="filter-count">2</span></button>
+                            </div>
+
+                            <form class="search-panel" id="search-form">
+                                <label class="search-field"><i data-lucide="search"></i><input id="graduate-search"
+                                        type="search" placeholder="Try a skill, role, project or name"
+                                        autocomplete="off"><kbd>/</kbd></label>
+                                <span class="search-divider"></span>
+                                <label class="select-field"><i data-lucide="map-pin"></i><select id="location-filter"
+                                        aria-label="Filter by location">
+                                        <option value="">Anywhere</option>
+                                        <option>London</option>
+                                        <option>Manchester</option>
+                                        <option>Bristol</option>
+                                        <option>Remote</option>
+                                    </select></label>
+                                <button class="search-submit" type="submit" aria-label="Search graduates"><i
+                                        data-lucide="arrow-right"></i></button>
+                            </form>
+
+                            <div class="filter-drawer" id="filter-drawer" hidden>
+                                <label>Skill<select id="discipline-filter">
+                                        <option value="">All disciplines</option>
+                                        <option>Product design</option>
+                                        <option>Software engineering</option>
+                                        <option>Marketing</option>
+                                        <option>Data science</option>
+                                    </select></label>
+                                <label>Availability<select id="availability-filter">
+                                        <option value="">Any availability</option>
+                                        <option>Available now</option>
+                                        <option>Open to opportunities</option>
+                                    </select></label>
+                                <button id="clear-filters" type="button">Clear filters</button>
+                            </div>
+
+                            <div class="results-toolbar">
+                                <div class="result-tabs" role="tablist" aria-label="Graduate results">
+                                    <button class="result-tab active" role="tab" aria-selected="true"
+                                        data-sort="recommended">For you <span>18</span></button>
+                                    <button class="result-tab" role="tab" aria-selected="false"
+                                        data-sort="recent">Recently
+                                        active</button>
+                                    <button class="result-tab" role="tab" aria-selected="false"
+                                        data-sort="projects">Project
+                                        showcase</button>
+                                </div>
+                                <button class="view-toggle" id="view-toggle" aria-label="Switch results layout"><i
+                                        data-lucide="layout-grid"></i></button>
+                            </div>
+
+                            <div class="graduate-list" id="graduate-list" aria-live="polite"></div>
+                            <div class="empty-state" id="empty-state" hidden><span><i
+                                        data-lucide="search-x"></i></span><strong>No graduates found</strong>
+                                <p>Try a different search or clear a filter.</p><button id="empty-clear">Clear
+                                    search</button>
+                            </div>
+                            <button class="load-more" id="load-more">Show more graduates <i
+                                    data-lucide="arrow-down"></i></button>
+                        </section>
+
+                        <aside class="right-rail">
+                            <section class="rail-section network-card">
+                                <div class="rail-heading">
+                                    <div><span class="rail-kicker">GROW YOUR CIRCLE</span>
+                                        <h3>People to know</h3>
+                                    </div><button class="subtle-icon" aria-label="More suggestions"><i
+                                            data-lucide="ellipsis"></i></button>
+                                </div>
+                                <div class="suggestion-list" id="suggestion-list"></div>
+                                <button class="rail-link" data-view-link="network">Explore your network <i
+                                        data-lucide="arrow-right"></i></button>
+                            </section>
+
+                            <section class="event-card">
+                                <div class="event-image" role="img"
+                                    aria-label="Professionals networking at an industry event"><span
+                                        class="event-tag"><i data-lucide="radio"></i> COMING UP</span><span
+                                        class="event-date"><b>06</b><small>NOV</small></span></div>
+                                <div class="event-details"><span class="event-type">GRADBRIDGE LIVE · ONLINE</span>
+                                    <h3>Building the teams of tomorrow</h3>
+                                    <p>Meet bright minds shaping the future of work.</p>
+                                    <div class="event-attendance">
+                                        <div class="attendee-stack"><img
+                                                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=64&q=80"
+                                                alt=""><img
+                                                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=64&q=80"
+                                                alt=""><img
+                                                src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=64&q=80"
+                                                alt=""></div><span>+84 attending</span><button id="rsvp-button"
+                                            aria-pressed="false" class="rsvp-button">Save my spot</button>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <div class="rail-footer"><a href="#about">About GradBridge</a><a
+                                    href="#privacy">Privacy</a><a href="#help">Help</a><span>© 2025 GradBridge</span>
+                            </div>
+                        </aside>
+                    </div>
+                </section>
+
+                <section class="page" id="page-network" hidden aria-labelledby="network-title">
+                    <div class="welcome-row">
+                        <div>
+                            <h1 id="network-title">My network</h1>
+                            <p>Keep track of your connections and requests, and find people worth meeting.</p>
+                        </div>
+                    </div>
+                    <div class="stat-row" id="network-stats"></div>
+                    <div class="content-grid">
+                        <section>
+                            <label class="search-field panel-search"><i data-lucide="search"></i><input
+                                    id="network-search" type="search" placeholder="Search your network"
+                                    aria-label="Search your network" autocomplete="off"></label>
+                            <div class="people-list" id="network-list"></div>
+                            <div class="empty-note" id="network-empty" hidden>No one matches that search. Try a name,
+                                skill or city.</div>
+                        </section>
+                        <aside class="right-rail">
+                            <section class="rail-section">
+                                <div class="rail-heading">
+                                    <h3>People to know</h3>
+                                </div>
+                                <div class="suggestion-list" id="network-suggestions"></div>
+                            </section>
+                        </aside>
+                    </div>
+                </section>
+
+                <section class="page" id="page-opportunities" hidden aria-labelledby="opp-title">
+                    <div class="welcome-row">
+                        <div>
+                            <h1 id="opp-title">Opportunities</h1>
+                            <p>Share the roles, placements and projects your organisation is building.</p>
+                        </div>
+                        <button class="button button-dark" type="button" data-open-opportunity><i
+                                data-lucide="plus"></i> Post an opportunity</button>
+                    </div>
+                    <div class="results-toolbar" style="margin-bottom:14px">
+                        <div class="result-tabs" role="tablist" aria-label="Filter opportunities">
+                            <button class="result-tab active" role="tab" aria-selected="true"
+                                data-opp-filter="all">All</button>
+                            <button class="result-tab" role="tab" aria-selected="false"
+                                data-opp-filter="open">Open</button>
+                            <button class="result-tab" role="tab" aria-selected="false"
+                                data-opp-filter="closed">Closed</button>
+                        </div>
+                    </div>
+                    <div class="opp-list" id="opportunity-list" aria-live="polite"></div>
+                </section>
+
+                <section class="page" id="page-events" hidden aria-labelledby="events-title">
+                    <div class="welcome-row">
+                        <div>
+                            <h1 id="events-title">Events</h1>
+                            <p>Create space for thoughtful conversations between graduates and industry.</p>
+                        </div>
+                    </div>
+                    <div class="event-list" id="event-list"></div>
+                </section>
+
+                <section class="page" id="page-messages" hidden aria-labelledby="messages-title">
+                    <div class="welcome-row">
+                        <div>
+                            <h1 id="messages-title">Messages</h1>
+                            <p>Keep conversations moving, from first hello to the next big idea.</p>
+                        </div>
+                    </div>
+                    <div class="messages-layout" id="messages-layout"></div>
+                </section>
+
+                <section class="page" id="page-company" hidden aria-labelledby="company-title">
+                    <div class="welcome-row">
+                        <div>
+                            <h1 id="company-title">Company profile</h1>
+                            <p>Give graduates a feel for the people and purpose behind your organisation.</p>
+                        </div>
+                    </div>
+                    <div class="content-grid">
+                        <form class="panel" id="company-form">
+                            <div class="form-grid">
+                                <label class="field">Company name<input name="name" required></label>
+                                <label class="field">Website<input name="website" placeholder="yourcompany.com"></label>
+                                <label class="field">Team size<select name="size">
+                                        <option>1-10 people</option>
+                                        <option>11-50 people</option>
+                                        <option>51-100 people</option>
+                                        <option>101-500 people</option>
+                                        <option>500+ people</option>
+                                    </select></label>
+                                <label class="field">Location<input name="location"></label>
+                                <label class="field wide">About your company<textarea name="about"
+                                        placeholder="What does your team make, and what is it like to work there?"></textarea></label>
+                                <div class="settings-row wide" style="grid-column:1/-1"><span>Profile
+                                        visibility<small>Graduates can see your profile</small></span><label
+                                        class="switch"><input type="checkbox" name="visible" role="switch"
+                                            aria-label="Profile visible to graduates"><span></span></label></div>
+                            </div>
+                            <div class="form-actions"><button class="button button-dark" type="submit">Save
+                                    changes</button></div>
+                        </form>
+                        <aside class="right-rail">
+                            <section class="panel">
+                                <h3>Profile strength</h3>
+                                <div class="strength"><span id="company-strength-bar"></span></div>
+                                <p id="company-strength-text"></p>
+                            </section>
+                        </aside>
+                    </div>
+                </section>
+
+                <section class="page" id="page-settings" hidden aria-labelledby="settings-title">
+                    <div class="welcome-row">
+                        <div>
+                            <h1 id="settings-title">Settings</h1>
+                            <p>Choose how you connect, communicate and show up on GradBridge.</p>
+                        </div>
+                    </div>
+                    <div id="settings-body" style="max-width:720px"></div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+    <dialog id="opportunity-dialog" aria-labelledby="opp-dialog-title">
+        <form id="opportunity-form">
+            <h2 id="opp-dialog-title">Post an opportunity</h2>
+            <div class="form-grid">
+                <label class="field wide">Role title<input name="title" required maxlength="80"
+                        placeholder="Graduate data analyst"></label>
+                <label class="field">Location<input name="location" placeholder="London, Remote"></label>
+                <label class="field">Type<select name="type">
+                        <option>Full-time</option>
+                        <option>Part-time</option>
+                        <option>Internship</option>
+                        <option>Graduate programme</option>
+                    </select></label>
+                <label class="field wide">Discipline<select name="discipline">
+                        <option>Product design</option>
+                        <option>Engineering</option>
+                        <option>Marketing</option>
+                        <option>Data science</option>
+                    </select></label>
+            </div>
+            <div class="form-actions"><button class="button button-light" type="button"
+                    data-close-dialog>Cancel</button><button class="button button-dark" type="submit">Post
+                    opportunity</button></div>
+        </form>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"><i data-lucide="check-circle-2"></i><span></span>
+    </div>
+    <script src="https://unpkg.com/lucide@0.468.0"></script>
+    {{ graduates|json_script:"graduates-data" }}
+    <script src="{% static 'core/script.js' %}"></script>
+</body>
+
+</html>
