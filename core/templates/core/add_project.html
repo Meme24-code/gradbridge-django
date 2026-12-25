@@ -1,0 +1,11 @@
+{% extends "registration/auth_base.html" %}
+{% block title %}Add project | GradBridge{% endblock %}
+{% block content %}
+  <h1>Add a project</h1>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save project</button>
+  </form>
+  <div class="links"><a href="{% url 'my_profile' %}">Cancel</a></div>
+{% endblock %}

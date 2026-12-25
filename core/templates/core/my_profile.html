@@ -1,0 +1,30 @@
+{% extends "registration/auth_base.html" %}
+{% block title %}My profile | GradBridge{% endblock %}
+{% block content %}
+<h1>{{ profile.full_name }}</h1>
+<p>{{ profile.degree }}, {{ profile.institution }}</p>
+<p>Class of {{ profile.graduation_year }}</p>
+{% if profile.location %}<p>Location: {{ profile.location }}</p>{% endif %}
+{% if profile.bio %}<p>{{ profile.bio }}</p>{% endif %}
+{% if profile.cv_link %}<p><a href="{{ profile.cv_link }}">View CV</a></p>{% endif %}
+<p><strong>Skills:</strong>
+    {% for skill in profile.skills.all %}{{ skill.name }}{% if not forloop.last %}, {% endif %}{% empty %}None added
+    yet{% endfor %}
+</p>
+
+<h3>Projects</h3>
+{% for project in profile.projects.all %}
+<p><strong>{{ project.title }}</strong><br>
+    {{ project.description }}<br>
+    {% if project.link %}<a href="{{ project.link }}">View project</a>{% endif %}</p>
+{% empty %}
+<p>No projects added yet.</p>
+{% endfor %}
+<p><a href="{% url 'add_project' %}">Add a project</a></p>
+
+<p>{% if profile.available_for_work %}Available for work{% else %}Not currently available{% endif %}</p>
+<p>{% if profile.visible_to_recruiters %}Visible to recruiters{% else %}Hidden from recruiters{% endif %}</p>
+<p><a href="{% url 'edit_profile' %}">Edit profile</a></p>
+<form method="post" action="{% url 'logout' %}">
+    {% csrf_token %}
+    <button type="submit">Log out</button>
