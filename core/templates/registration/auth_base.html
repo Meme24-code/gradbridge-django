@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}GradBridge{% endblock %}</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f6fa; margin: 0; }
+    .card { max-width: 460px; margin: 48px auto; background: #fff; padding: 28px;
+            border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+    h1 { margin-top: 0; color: #1f3864; }
+    p { margin: 0 0 14px; }
+    label { display: block; font-weight: bold; margin-bottom: 4px; }
+    input { width: 100%; padding: 8px; box-sizing: border-box; }
+    button { background: #1f3864; color: #fff; border: 0; padding: 10px 18px;
+             border-radius: 6px; cursor: pointer; }
+    .helptext { display: block; font-size: 12px; color: #666; }
+    .errorlist { color: #b00020; padding-left: 18px; margin: 4px 0; }
+    .links { margin-top: 18px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    {% block content %}{% endblock %}
+  </div>
+</body>
+</html>

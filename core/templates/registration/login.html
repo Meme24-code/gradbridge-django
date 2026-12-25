@@ -1,0 +1,15 @@
+{% extends "registration/auth_base.html" %}
+{% block title %}Log in | GradBridge{% endblock %}
+{% block content %}
+  <h1>Log in</h1>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Log in</button>
+  </form>
+  <div class="links">
+    New here?
+    <a href="{% url 'register_graduate' %}">Register as a graduate</a> |
+    <a href="{% url 'register_recruiter' %}">Register as a recruiter</a>
+  </div>
+{% endblock %}
