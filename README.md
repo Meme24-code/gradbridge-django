@@ -10,4 +10,4 @@ A Django web app that helps graduates show real projects and helps recruiters fi
 5. python manage.py createsuperuser
 6. python manage.py runserver
 
-Add some Skills in /admin/, then register a graduate and a recruiter at /register/graduate/ and /register/recruiter/.
+Add some Skills in /admin/, then register a graduate and a recruiter at /register/graduate/ and /register/recruiter/.S
